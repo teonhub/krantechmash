@@ -12,7 +12,7 @@
                 { name: 'keywords', content: 'проекты крантехмаш, кран опорный однобалочный, кран однобалочный' },
                 { property: 'og:title', content: 'Реализованный проект для завода им.Медведева' },
                 { property: 'og:description', content: 'Реализованный проект опорного однобалочного крана грузоподъёмностью до 5 тонн, для предприятия «Завод им. Медведева» в городе Орле' },
-                { property: 'og:image', content: '/image/short/shorts-001.jpg' },
+                { property: 'og:image', content: 'https://ktmcranes.ru/image/short/shorts-001.jpg' },
                 { property: 'og:url', content: 'https://ktmcranes.ru'+`${route.path}` },
                 { property: 'og:type', content: 'website' },
                 { property: 'og:site_name', content: 'ПК Крантехмаш' },

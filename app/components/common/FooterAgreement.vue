@@ -14,7 +14,7 @@
 <template>
     <div class="footer-items">
         <ul>
-            <li>Адрес</li>
+            <li>Соглашение</li>
             <li v-for="agreement in agreements" :key="agreement.name">
                 <NuxtLink :to="agreement.url">{{ agreement.name }}</NuxtLink>
             </li>

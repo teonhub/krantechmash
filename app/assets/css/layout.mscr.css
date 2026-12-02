@@ -1,5 +1,9 @@
-@media (max-width: 575.98px) {
-    header, main .salutation .inner-center::before, main .salutation .inner-center::after, main .salutation .inner-right .arrow-down, .main .engineering-heading, .layout-figure{
+@media (max-width: 768px) {
+    header,
+    main .salutation .inner-center::before,
+    main .salutation .inner-center::after,
+    main .salutation .inner-right .arrow-down,
+    main .engineering-heading, .layout-figure{
         display: none;
     }
     header.device-575 {
@@ -319,7 +323,7 @@
         background: #000;
     }
     main .layout-heading h1 {
-        line-height: 56px;
+        line-height: 48px;
         color: #fff;
     }
     main .content-page {
@@ -456,7 +460,7 @@
         border: 1px solid #111;
         border-radius: 50%;
         text-align: center;
-        line-height: 80px;
+        line-height: 78px;
     }
     .calling-mobile a{
         font-size: 0;

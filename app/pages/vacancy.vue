@@ -15,7 +15,7 @@
                 { name: 'keywords', content: 'вакансии, вакансии крантехмаш' },
                 { property: 'og:title', content: 'Вакансии на производстве' },
                 { property: 'og:description', content: 'Открыты вакансии в ПК Крантехмаш. Мы предлагаем стабильную работу, конкурентную зарплату и возможности для профессионального роста. Узнайте о текущих вакансиях и условиях трудоустройства на нашем сайте' },
-                { property: 'og:image', content: '/image/short/shorts-001.jpg' },
+                { property: 'og:image', content: 'https://ktmcranes.ru/image/short/shorts-001.jpg' },
                 { property: 'og:url', content: 'https://ktmcranes.ru'+`${route.path}` },
                 { property: 'og:type', content: 'website' },
                 { property: 'og:site_name', content: 'ПК Крантехмаш' },

@@ -12,7 +12,7 @@
                 { name: 'keywords', content: 'грузоподъёмные краны, производство краны, завод кранов, крантехмаш' },
                 { property: 'og:title', content: 'Завод-изготовитель грузоподъемного оборудования' },
                 { property: 'og:description', content: 'Решения для промышленности: грузоподъёмные краны любой сложности до 50 тонн. Концевые балки, консольные, козловые, опорные и подвесные краны, перегрузочные устройства. Полный цикл от конструкторскго бюро (проектирование) до ввода в эксплуатацию. Доставка промышленных кранов по всей РФ.' },
-                { property: 'og:image', content: '/image/short/shorts-001.jpg' },
+                { property: 'og:image', content: 'https://ktmcranes.ru/image/short/shorts-001.jpg' },
                 { property: 'og:url', content: 'https://ktmcranes.ru' },
                 { property: 'og:type', content: 'website' },
                 { property: 'og:site_name', content: 'ПК Крантехмаш' },
@@ -23,9 +23,9 @@
 </script>
 <template>
     <main>
-    <AppSalutation />
+    <LayoutAppSalutation />
     <AppEngineering />
-    <AppProekt />
-    <AppShorts />
+    <LayoutAppProekt />
+    <LayoutAppShorts />
     </main>
 </template>

@@ -12,7 +12,7 @@
                 { name: 'keywords', content: 'контакты крантехмаш' },
                 { property: 'og:title', content: 'Контакты | ПК Крантехмаш' },
                 { property: 'og:description', content: 'Контактная информация ПК Крантехмаш. Телефон, адрес, схема проезда на предприятие.' },
-                { property: 'og:image', content: '/image/short/shorts-001.jpg' },
+                { property: 'og:image', content: 'https://ktmcranes.ru/image/short/shorts-001.jpg' },
                 { property: 'og:url', content: 'https://ktmcranes.ru'+`${route.path}` },
                 { property: 'og:type', content: 'website' },
                 { property: 'og:site_name', content: 'ПК Крантехмаш' },
@@ -58,10 +58,13 @@
                         <h2>Схема проезда</h2>
                     </div>
                         <div class="map-content map-locked">
-                            <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A0df82c37772fa2fb130855464ac0016783a473089aad77c18418e156ff132cff&amp;source=constructor"
-                                width="100%"
-                                height="700"
-                                frameborder="0">
+                            <iframe 
+                                id="map_905865507" 
+                                frameborder="0" 
+                                width="100%" 
+                                height="700px" 
+                                src="https://makemap.2gis.ru/widget?data=eJw1Ts1Og0AQfpfxSuqywEJJemjaSDQ9lF40Nj0QdrSbLAxZVmNLeHcH0LnN9z8AOY0OdYHUoHcGe8jPA_hbh5DDE1b-yyEE0Dnq0PmZH6AmS475BzEf8954OznEy2PZmH3Z-GIrDvvyWxc7cXg7XfUu4_9ktpsNyzX2tTOdN9SyiYH7c6vxB_JQ_N8YwOcy6jZV_i06kmk962vi4aat_Dw4UishlAwSuVqHWbwOL-w2muNUGo2XAJqqO1Jvlr4BbOUhX8QyjmUWRSqSYRKAnfg5LROpUipNs0QxfidqpjSO5eFk7esV0b7P6Edlexx_AX3mZAQ" 
+                                sandbox="allow-modals allow-forms allow-scripts allow-same-origin allow-popups allow-top-navigation-by-user-activation">
                             </iframe>
                         </div>
                     </div>

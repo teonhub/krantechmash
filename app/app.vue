@@ -1,9 +1,9 @@
 <template>
     <div>
-    <AppHeader />
+    <LayoutAppHeader />
     <NuxtPage />
-    <AppFooter />
-    <AppRequest />
-    <AppCall />
+    <LayoutAppFooter />
+    <LayoutAppRequest />
+    <LayoutAppCall />
     </div>
 </template>

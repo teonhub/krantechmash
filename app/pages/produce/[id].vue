@@ -2,7 +2,7 @@
 
     import { computed } from 'vue'
     import { useRoute } from 'vue-router'
-    import { useProduceStore } from '~/stores/produce'
+    import { useProduceStore } from '~/stores/products'
     import { ref, watch } from 'vue'
 
     const baseUrl = 'https://ktmcranes.ru'
@@ -47,7 +47,7 @@
             { name: 'keywords', content: computed(() => product.value?.seo_keyword) },
             { property: 'og:title', content: computed(() => product.value?.name) },
             { property: 'og:description', content: computed(() => product.value?.seo_descrip) },
-            { property: 'og:image', content: '/image/short/shorts-001.jpg' },
+            { property: 'og:image', content: 'https://ktmcranes.ru/image/short/shorts-001.jpg' },
             { property: 'og:url', content: 'https://ktmcranes.ru'+`${route.path}` },
             { property: 'og:type', content: 'website' },
             { property: 'og:site_name', content: 'ПК Крантехмаш' },
@@ -134,7 +134,7 @@
                 </div>
             </div>
         </div>
-    <AppShorts />
+    <LayoutAppShorts />
     </main>
 </template>
 

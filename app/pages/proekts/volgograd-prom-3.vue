@@ -12,7 +12,7 @@
                 { name: 'keywords', content: 'проекты крантехмаш, кран однобалочный' },
                 { property: 'og:title', content: 'Реализованный проект крана опорного однобалочного' },
                 { property: 'og:description', content: 'Реализованный третий проект крана опорного однобалочного грузоподъёмностью до 5 тонн, для промышленного предприятия в городе Волгоград' },
-                { property: 'og:image', content: '/image/short/shorts-001.jpg' },
+                { property: 'og:image', content: 'https://ktmcranes.ru/image/short/shorts-001.jpg' },
                 { property: 'og:url', content: 'https://ktmcranes.ru'+`${route.path}` },
                 { property: 'og:type', content: 'website' },
                 { property: 'og:site_name', content: 'ПК Крантехмаш' },

@@ -12,7 +12,7 @@
                 { name: 'keywords', content: '' },
                 { property: 'og:title', content: 'Файлов-Cookie | ПК Крантехмаш' },
                 { property: 'og:description', content: '' },
-                { property: 'og:image', content: '/image/short/shorts-001.jpg' },
+                { property: 'og:image', content: 'https://ktmcranes.ru/image/short/shorts-001.jpg' },
                 { property: 'og:url', content: 'https://ktmcranes.ru'+`${route.path}` },
                 { property: 'og:type', content: 'website' },
                 { property: 'og:site_name', content: 'ПК Крантехмаш' },

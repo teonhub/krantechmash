@@ -13,7 +13,7 @@ header.device-575, .calling-mobile{
 }
 
 body{
-    font-family: var(--main-font);
+    font-family: "IBM Plex Mono", monospace;
     background-color: #000;
 }
 
@@ -175,7 +175,7 @@ main .salutation .inner-left .heading .paragrah-large{
 
 main .salutation .inner-left .paragrah-small{
     font-size: 15px;
-    line-height: 24px;
+    line-height: 22px;
     color: #000;
     font-family: "IBM Plex Mono", monospace;
     font-weight: 500;
@@ -368,8 +368,8 @@ main .layout-heading {
 main .layout-heading h1 {
     font-family: 'Condens';
     text-transform: uppercase;
-    font-size: clamp(3.625rem, 7.5vw, 5.75rem);
-    line-height: 70px;
+    font-size: clamp(3.0rem, 7.5vw, 5.75rem);
+    line-height: 76px;
     font-weight: 100;
 }   
 
@@ -458,8 +458,9 @@ main .engineering .grid-4 .engin-wrap .engin-price{
     display: inline-block;
     height: 32px;
     line-height: 32px;
-    padding: 0 15px;
+    padding: 0 10px;
     margin-bottom: 50px;
+    margin-right: 5px;
     font-size: 13px;
     font-family: "IBM Plex Mono", monospace;
     font-weight: 500;
@@ -875,10 +876,11 @@ main .proekt-wrap .proekt-gallery picture img {
 
 main .link-back{
     padding-top: 30px;
+    padding-bottom: 5px;
     text-align: center;
 }
 
-main .link-back a{
+main .link-back a {
     font-family: "IBM Plex Mono", monospace;
     font-weight: 400;
     letter-spacing: -.3px;
@@ -892,7 +894,7 @@ main .link-back a{
     transition: all 0.3s ease-in-out 0s;
 }
 
-main .link-back a:hover{
+main .link-back a:hover {
     border-bottom: 1px solid #fff;
     transition: all 0.3s ease-in-out 0s;
 }
@@ -1260,3 +1262,183 @@ footer .krantechmash img{
 .layout-logotype.white svg{
     fill: #fff;
 }
+
+
+/* --- Base Static --- */
+
+.base-static {
+    margin-top: 1px;
+}
+
+.base-static .grid-4 {
+    display: grid;
+    grid-template-rows: auto auto;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1px;
+}
+
+.base-static .grid-4 .static-prew {
+    box-sizing: border-box;
+    background-color: #fff;
+}
+
+.base-static .grid-4 .static-prew:first-child {
+    border-top-left-radius: 30px;
+}
+
+.base-static .grid-4 .static-prew:first-child img {
+    border-top-left-radius: 30px;
+}
+
+.base-static .grid-4 .static-prew:nth-child(3) {
+    border-top-right-radius: 30px;
+}
+
+.base-static .grid-4 .static-prew:nth-child(3) img {
+    border-top-right-radius: 30px;
+}
+
+.base-static .grid-4 .static-prew a {
+    text-decoration: none;
+    color: #000;
+}
+
+.base-static .grid-4 .static-prew a img {
+    width: 100%;
+    filter: grayscale(100%);
+    transition: all 0.3s ease-in-out 0s;
+}
+
+.base-static .grid-4 .static-prew a:hover img {
+    filter: grayscale(0%);
+}
+
+.base-static .grid-4 .static-prew .static-box {
+    padding: 45px;
+}
+
+.base-static .grid-4 .static-prew .static-box .static-name {
+    margin: 25px 0 15px 0;
+    font-family: 'Condens';
+    text-transform: uppercase;
+    font-size: 54px;
+    line-height: 50px;
+}
+
+.base-static .grid-4 .static-prew .static-box .static-rubric {
+    font-size: 12px;
+    line-height: 24px;
+    color: #fff;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 500;
+    letter-spacing: -.3px;
+    display: inline-block;
+    padding: 3px 15px;
+    background: #000;
+}
+
+.base-static .grid-4 .static-prew .static-box .static-intro {
+    font-size: 15px;
+    line-height: 20px;
+    color: #000;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 500;
+    letter-spacing: -.3px;
+}
+
+.base-wrap {
+    margin-top: 1px;
+    background: #fff;
+    padding: 40px;
+    border-radius: 30px;
+}
+
+.base-image {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding-top: 50px;
+}
+
+.base-image img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+@media (max-width: 600px) {
+    .base-image {
+        padding-top: 0;
+    }
+}
+
+.base-content {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 40px 0;
+}
+
+.base-content h2,
+.base-content h3,
+.base-content h4 {
+    padding: 30px 0 10px 0;
+    font-family: 'Condens';
+    text-transform: uppercase;
+    font-size: 68px;
+    font-weight: 100;
+}
+
+.base-content p {
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 24px;
+}
+
+@media (max-width: 600px) {
+
+    .base-static .grid-4 {
+        grid-template-columns: 1fr;
+    }
+
+    .base-static .grid-4 .static-prew:first-child {
+        border-top-left-radius: 30px;
+        border-top-right-radius: 30px;
+    }
+
+    .base-static .grid-4 .static-prew:first-child img {
+        border-top-left-radius: 30px;
+        border-top-right-radius: 30px;
+    }
+
+    .base-static .grid-4 .static-prew:nth-child(3) {
+        border-top-right-radius: 0;
+    }
+
+    .base-static .grid-4 .static-prew:nth-child(3) img {
+        border-top-right-radius: 0;
+    }
+
+    .base-static .grid-4 .static-prew .static-box {
+        padding: 30px 45px 15px 45px;
+    }
+
+    .base-static .grid-4 .static-prew .static-box .static-name {
+        font-size: 38px;
+        line-height: 36px;
+    }
+
+    .base-content {
+        padding: 20px 0 0 0;
+    }
+
+    .base-content h2,
+    .base-content h3,
+    .base-content h4 {
+        font-size: 40px;
+        line-height: 38px;
+    }
+
+    .base-content p {
+        font-size: 14px;
+        line-height: 22px;
+        }
+    }
+

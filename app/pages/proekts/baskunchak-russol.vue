@@ -12,7 +12,7 @@
                 { name: 'keywords', content: 'проекты крантехмаш, кран опорный однобалочный, кран опорный' },
                 { property: 'og:title', content: 'Реализованный проект для Руссоль' },
                 { property: 'og:description', content: 'Реализованный проект крана опорного однобалочного грузоподъёмностью до 15 тонн, для предприятия «Руссоль» в поселке Нижний Баскунчак' },
-                { property: 'og:image', content: '/image/short/shorts-001.jpg' },
+                { property: 'og:image', content: 'https://ktmcranes.ru/image/short/shorts-001.jpg' },
                 { property: 'og:url', content: 'https://ktmcranes.ru'+`${route.path}` },
                 { property: 'og:type', content: 'website' },
                 { property: 'og:site_name', content: 'ПК Крантехмаш' },

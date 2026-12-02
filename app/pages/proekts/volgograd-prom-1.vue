@@ -12,7 +12,7 @@
                 { name: 'keywords', content: 'проекты крантехмаш, кран опорный двухбалочный, кран двухбалочный, кран опорный' },
                 { property: 'og:title', content: 'Реализованный проект крана опорного двухбалочного' },
                 { property: 'og:description', content: 'Реализованный проект крана высоконагрузочного опорного двухбалочного грузоподъёмностью до 20 тонн, для промышленного предприятия в городе Волгоград' },
-                { property: 'og:image', content: '/image/short/shorts-001.jpg' },
+                { property: 'og:image', content: 'https://ktmcranes.ru/image/short/shorts-001.jpg' },
                 { property: 'og:url', content: 'https://ktmcranes.ru'+`${route.path}` },
                 { property: 'og:type', content: 'website' },
                 { property: 'og:site_name', content: 'ПК Крантехмаш' },

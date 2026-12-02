@@ -12,7 +12,7 @@
                 { name: 'keywords', content: 'проекты крантехмаш, кран козловой' },
                 { property: 'og:title', content: 'Реализованный проект для Русполимет' },
                 { property: 'og:description', content: 'Реализованный проект крана козлового грузоподъёмностью до 16 тонн, для предприятия «Русполимет» в городе Кулебаки. Изготовление изделия и монтаж составил 45 рабочих дней' },
-                { property: 'og:image', content: '/image/short/shorts-001.jpg' },
+                { property: 'og:image', content: 'https://ktmcranes.ru/image/short/shorts-001.jpg' },
                 { property: 'og:url', content: 'https://ktmcranes.ru'+`${route.path}` },
                 { property: 'og:type', content: 'website' },
                 { property: 'og:site_name', content: 'ПК Крантехмаш' },

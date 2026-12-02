@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-09-12 12:00">
+    <shop>
+        <name>Крантехмаш</name>
+        <company>ООО «Крантехмаш»</company>
+        <url>https://ktmcranes.ru</url>
+        <currencies>
+            <currency id="RUB" rate="1"/>
+        </currencies>
+        <categories>
+            <category id="1">Концевые балки</category>
+            <category id="2" parentId="1">К подвесному крану</category>
+        </categories>
+        <offers>
+            <offer id="15" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-1t-6m</url>
+                <price>160000</price>
+                <currencyId>RUB</currencyId>
+                <categoryId>2</categoryId>
+                <name>Концевая балка к подвесному крану, 1т, 6м, без тормоза</name>
+                <description>Концевая балка для подвесных кранов: грузоподъёмность до 1 тонны, ширина пролёта 6 метров, электрический привод, без тормоза. Сертифицированная продукция. Гарантия и обслуживание.</description>
+                <picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture>
+                <vendorCode>KБП-1T6M</vendorCode>
+                <param name="Грузоподъёмность">1 т</param>
+                <param name="Ширина пролёта">6 м</param>
+                <param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="16" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-1t-6m-tormoz</url>
+                <price>180000</price>
+                <currencyId>RUB</currencyId>
+                <categoryId>2</categoryId>
+                <name>Концевая балка к подвесному крану, 1т, 6м, с тормозом</name>
+                <description>Концевая балка для подвесных кранов: грузоподъёмность до 1 тонны, ширина пролёта 6 метров, электрический привод, с тормозом. Сертифицированная продукция. Гарантия и обслуживание.</description>
+                <picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture>
+                <vendorCode>KБП-1T6MТ</vendorCode>
+                <param name="Грузоподъёмность">1 т</param>
+                <param name="Ширина пролёта">6 м</param>
+                <param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="17" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-1t-9m</url>
+                <price>160000</price>
+                <currencyId>RUB</currencyId>
+                <categoryId>2</categoryId>
+                <name>Концевая балка к подвесному крану, 1т, 9м, без тормоза</name>
+                <description>Концевая балка для подвесных кранов: грузоподъёмность до 1 тонны, ширина пролёта 9 метров, электрический привод, без тормоза. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-1T9M</vendorCode><param name="Грузоподъёмность">1 т</param><param name="Ширина пролёта">9 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="18" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-1t-9m-tormoz</url>
+                <price>180000</price>
+                <currencyId>RUB</currencyId>
+                <categoryId>2</categoryId>
+                <name>Концевая балка к подвесному крану, 1т, 9м, с тормозом</name>
+                <description>Концевая балка для подвесных кранов: грузоподъёмность до 1 тонны, ширина пролёта 9 метров, электрический привод, с тормозом. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-1T9MТ</vendorCode><param name="Грузоподъёмность">1 т</param><param name="Ширина пролёта">9 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="19" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-1t-15m</url>
+                <price>160000</price>
+                <currencyId>RUB</currencyId>
+                <categoryId>2</categoryId>
+                <name>Концевая балка к подвесному крану, 1т, 15м, без тормоза</name>
+                <description>Концевая балка для подвесных кранов: грузоподъёмность до 1 тонны, ширина пролёта 15 метров, электрический привод, без тормоза. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-1T15M</vendorCode><param name="Грузоподъёмность">1 т</param><param name="Ширина пролёта">15 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="20" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-1t-15m-tormoz</url>
+                <price>180000</price>
+                <currencyId>RUB</currencyId>
+                <categoryId>2</categoryId>
+                <name>Концевая балка к подвесному крану, 1т, 15м, с тормозом</name>
+                <description>Концевая балка для подвесных кранов: грузоподъёмность до 1 тонны, ширина пролёта 15 метров, электрический привод, с тормозом. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-1T15MТ</vendorCode><param name="Грузоподъёмность">1 т</param><param name="Ширина пролёта">15 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="21" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-2t-6m</url>
+                <price>200000</price>
+                <currencyId>RUB</currencyId>
+                <categoryId>2</categoryId>
+                <name>Концевая балка к подвесному крану, 2т, 6м, без тормоза</name>
+                <description>Концевая балка для подвесных кранов: грузоподъёмность до 2 тонн, ширина пролёта 6 метров, электрический привод, без тормоза. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-2T6M</vendorCode><param name="Грузоподъёмность">2 т</param><param name="Ширина пролёта">6 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="22" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-2t-6m-tormoz</url>
+                <price>230000</price>
+                <currencyId>RUB</currencyId>
+                <categoryId>2</categoryId>
+                <name>Концевая балка к подвесному крану, 2т, 6м, с тормозом</name>
+                <description>Концевая балка для подвесных кранов: грузоподъёмность до 2 тонн, ширина пролёта 6 метров, электрический привод, с тормозом. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-2T6MТ</vendorCode><param name="Грузоподъёмность">2 т</param><param name="Ширина пролёта">6 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="23" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-2t-9m</url>
+                <price>200000</price>
+                <currencyId>RUB</currencyId>
+                <categoryId>2</categoryId>
+                <name>Концевая балка к подвесному крану, 2т, 9м, без тормоза</name>
+                <description>Концевая балка для подвесных кранов: грузоподъёмность до 2 тонн, ширина пролёта 9 метров, электрический привод, без тормоза. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-2T9M</vendorCode><param name="Грузоподъёмность">2 т </param><param name="Ширина пролёта">9 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="24" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-2t-9m-tormoz</url>
+                <price>230000</price>
+                <currencyId>RUB</currencyId>
+                <categoryId>2</categoryId>
+                <name>Концевая балка к подвесному крану, 2т, 9м, с тормозом</name>
+                <description>Концевая балка для подвесных кранов: грузоподъёмность до 2 тонн, ширина пролёта 9 метров, электрический привод, с тормозом. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-2T9MТ</vendorCode><param name="Грузоподъёмность">2 т</param><param name="Ширина пролёта">9 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="25" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-2t-15m</url>
+                <price>200000</price>
+                <currencyId>RUB</currencyId>
+                <categoryId>2</categoryId>
+                <name>Концевая балка к подвесному крану, 2т, 15м, без тормоза</name>
+                <description>Концевая балка для подвесных кранов: грузоподъёмность до 2 тонн, ширина пролёта 15 метров, электрический привод, без тормоза. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-2T15M</vendorCode><param name="Грузоподъёмность">2 т</param><param name="Ширина пролёта">15 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="26" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-2t-15m-tormoz</url>
+                <price>230000</price>
+                <currencyId>RUB</currencyId>
+                <categoryId>2</categoryId>
+                <name>Концевая балка к подвесному крану, 2т, 15м, с тормозом</name>
+                <description>Концевая балка для подвесных кранов: грузоподъёмность до 2 тонн, ширина пролёта 15 метров, электрический привод, с тормозом. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-2T15MТ</vendorCode><param name="Грузоподъёмность">2 т</param><param name="Ширина пролёта">15 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="27" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-3-2t-6m</url>
+                <price>220000</price>
+                <currencyId>RUB</currencyId>
+                <categoryId>2</categoryId>
+                <name>Концевая балка к подвесному крану, 3,2т, 6м, без тормоза</name>
+                <description>Концевая балка для подвесных кранов: грузоподъёмность до 3,2 тонны, ширина пролёта 6 метров, электрический привод, без тормоза. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-32T6M</vendorCode><param name="Грузоподъёмность">3,2 т</param><param name="Ширина пролёта">6 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="28" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-3-2t-6m-tormoz</url>
+                <price>250000</price>
+                <currencyId>RUB</currencyId>
+                <categoryId>2</categoryId>
+                <name>Концевая балка к подвесному крану, 3,2т, 6м, с тормозом</name>
+                <description>Концевая балка для подвесных кранов: грузоподъёмность до 3,2 тонны, ширина пролёта 6 метров, электрический привод, с тормозом. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-32T6MТ</vendorCode><param name="Грузоподъёмность">3,2 т</param><param name="Ширина пролёта">6 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="29" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-3-2t-9m</url>
+                <price>220000</price>
+                <currencyId>RUB</currencyId>
+                <categoryId>2</categoryId>
+                <name>Концевая балка к подвесному крану, 3,2т, 9м, без тормоза</name>
+                <description>Концевая балка для подвесных кранов: грузоподъёмность до 3,2 тонны, ширина пролёта 9 метров, электрический привод, без тормоза. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-32T9M</vendorCode><param name="Грузоподъёмность">3,2 т</param><param name="Ширина пролёта">9 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="30" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-3-2t-9m-tormoz</url>
+                <price>250000</price>
+                <currencyId>RUB</currencyId>
+                <categoryId>2</categoryId>
+                <name>Концевая балка к подвесному крану, 3,2т, 9м, с тормозом</name>
+                <description>Концевая балка для подвесных кранов: грузоподъёмность до 3,2 тонны, ширина пролёта 9 метров, электрический привод, с тормозом. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-32T9MТ</vendorCode><param name="Грузоподъёмность">3,2 т</param><param name="Ширина пролёта">9 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="31" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-3-2t-15m</url>
+                <price>220000</price>
+                <currencyId>RUB</currencyId>
+                <categoryId>2</categoryId>
+                <name>Концевая балка к подвесному крану, 3,2т, 15м, без тормоза</name>
+                <description>Концевая балка для подвесных кранов: грузоподъёмность до 3,2 тонны, ширина пролёта 15 метров, электрический привод, без тормоза. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-32T15M</vendorCode><param name="Грузоподъёмность">3,2 т</param><param name="Ширина пролёта">15 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="32" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-3-2t-15m-tormoz</url>
+                <price>250000</price>
+                <currencyId>RUB</currencyId>
+                <categoryId>2</categoryId>
+                <name>Концевая балка к подвесному крану, 3,2т, 15м, с тормозом</name>
+                <description>Концевая балка для подвесных кранов: грузоподъёмность до 3,2 тонны, ширина пролёта 15 метров, электрический привод, с тормозом. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-32T15MТ</vendorCode><param name="Грузоподъёмность">3,2 т</param><param name="Ширина пролёта">15 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="33" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-5t-6m</url>
+                <price>240000</price>
+                <currencyId>RUB</currencyId>
+                <categoryId>2</categoryId>
+                <name>Концевая балка к подвесному крану, 5т, 6м, без тормоза</name>
+                <description>Концевая балка для подвесных кранов: грузоподъёмность до 5 тонны, ширина пролёта 6 метров, электрический привод, без тормоза. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-5T6M</vendorCode><param name="Грузоподъёмность">5 т</param><param name="Ширина пролёта">6 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="34" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-5t-6m-tormoz</url><price>270000</price><currencyId>RUB</currencyId><categoryId>2</categoryId><name>Концевая балка к подвесному крану, 5т, 6м, с тормозом</name><description>Концевая балка для подвесных кранов: грузоподъёмность до 5 тонны, ширина пролёта 6 метров, электрический привод, с тормозом. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-5T6MТ</vendorCode><param name="Грузоподъёмность">5 т</param><param name="Ширина пролёта">6 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="35" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-5t-9m</url><price>240000</price><currencyId>RUB</currencyId><categoryId>2</categoryId><name>Концевая балка к подвесному крану, 5т, 9м, без тормоза</name><description>Концевая балка для подвесных кранов: грузоподъёмность до 5 тонны, ширина пролёта 9 метров, электрический привод, без тормоза. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-5T9M</vendorCode><param name="Грузоподъёмность">5 т</param><param name="Ширина пролёта">9 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="36" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-5t-9m-tormoz</url><price>270000</price><currencyId>RUB</currencyId><categoryId>2</categoryId><name>Концевая балка к подвесному крану, 5т, 9м, с тормозом</name><description>Концевая балка для подвесных кранов: грузоподъёмность до 5 тонны, ширина пролёта 9 метров, электрический привод, с тормозом. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-5T9MТ</vendorCode><param name="Грузоподъёмность">5 т</param><param name="Ширина пролёта">9 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="37" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-5t-15m</url><price>240000</price><currencyId>RUB</currencyId><categoryId>2</categoryId><name>Концевая балка к подвесному крану, 5т, 15м, без тормоза</name><description>Концевая балка для подвесных кранов: грузоподъёмность до 5 тонны, ширина пролёта 15 метров, электрический привод, без тормоза. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-5T15M</vendorCode><param name="Грузоподъёмность">5 т</param><param name="Ширина пролёта">15 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="38" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-5t-15m-tormoz</url><price>270000</price><currencyId>RUB</currencyId><categoryId>2</categoryId><name>Концевая балка к подвесному крану, 5т, 15м, с тормозом</name><description>Концевая балка для подвесных кранов: грузоподъёмность до 5 тонны, ширина пролёта 15 метров, электрический привод, с тормозом. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-5T15MТ</vendorCode><param name="Грузоподъёмность">5  т</param><param name="Ширина пролёта">15 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="39" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-6-3t-6m</url><price>280000</price><currencyId>RUB</currencyId><categoryId>2</categoryId><name>Концевая балка к подвесному крану, 6,3т, 6м, без тормоза</name><description>Концевая балка для подвесных кранов: грузоподъёмность до 6,3 тонны, ширина пролёта 6 метров, электрический привод, без тормоза. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-63T6M</vendorCode><param name="Грузоподъёмность">6,3 т</param><param name="Ширина пролёта">6 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="40" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-6-3t-6m-tormoz</url><price>310000</price><currencyId>RUB</currencyId><categoryId>2</categoryId><name>Концевая балка к подвесному крану, 6,3т, 6м, с тормозом</name><description>Концевая балка для подвесных кранов: грузоподъёмность до 6,3 тонны, ширина пролёта 6 метров, электрический привод, с тормозом. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-63T6MТ</vendorCode><param name="Грузоподъёмность">6,3 т</param><param name="Ширина пролёта">6 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="41" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-6-3t-9m</url><price>280000</price><currencyId>RUB</currencyId><categoryId>2</categoryId><name>Концевая балка к подвесному крану, 6,3т, 9м, без тормоза</name><description>Концевая балка для подвесных кранов: грузоподъёмность до 6,3 тонны, ширина пролёта 9 метров, электрический привод, без тормоза. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-63T9M</vendorCode><param name="Грузоподъёмность">6,3 т</param><param name="Ширина пролёта">9 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="42" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-6-3t-9m-tormoz</url><price>310000</price><currencyId>RUB</currencyId><categoryId>2</categoryId><name>Концевая балка к подвесному крану, 6,3т, 9м, с тормозом</name><description>Концевая балка для подвесных кранов: грузоподъёмность до 6,3 тонны, ширина пролёта 9 метров, электрический привод, с тормозом. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-63T9MТ</vendorCode><param name="Грузоподъёмность">6,3 т</param><param name="Ширина пролёта">9 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="43" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-6-3t-15m</url><price>280000</price><currencyId>RUB</currencyId><categoryId>2</categoryId><name>Концевая балка к подвесному крану, 6,3т, 15м, без тормоза</name><description>Концевая балка для подвесных кранов: грузоподъёмность до 6,3 тонны, ширина пролёта 15 метров, электрический привод, без тормоза. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-63T15M</vendorCode><param name="Грузоподъёмность">6,3 т</param><param name="Ширина пролёта">15 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="44" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-6-3t-15m-tormoz</url><price>310000</price><currencyId>RUB</currencyId><categoryId>2</categoryId><name>Концевая балка к подвесному крану, 6,3т, 15м, с тормозом</name><description>Концевая балка для подвесных кранов: грузоподъёмность до 6,3 тонны, ширина пролёта 15 метров, электрический привод, с тормозом. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-63T15MТ</vendorCode><param name="Грузоподъёмность">6,3 т</param><param name="Ширина пролёта">15 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="45" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-10t-6m</url><price>390000</price><currencyId>RUB</currencyId><categoryId>2</categoryId><name>Концевая балка к подвесному крану, 10т, 6м, без тормоза</name><description>Концевая балка для подвесных кранов: грузоподъёмность до 10 тонн, ширина пролёта 6 метров, электрический привод, без тормоза. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-10T6M</vendorCode><param name="Грузоподъёмность">10 т</param><param name="Ширина пролёта">6 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="46" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-10t-6m-tormoz</url><price>450000</price><currencyId>RUB</currencyId><categoryId>2</categoryId><name>Концевая балка к подвесному крану, 10т, 6м, с тормозом</name><description>Концевая балка для подвесных кранов: грузоподъёмность до 10 тонн, ширина пролёта 6 метров, электрический привод, с тормозом. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-10T6MТ</vendorCode><param name="Грузоподъёмность">10 т</param><param name="Ширина пролёта">6 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="47" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-10t-9m</url><price>390000</price><currencyId>RUB</currencyId><categoryId>2</categoryId><name>Концевая балка к подвесному крану, 10т, 9м, без тормоза</name><description>Концевая балка для подвесных кранов: грузоподъёмность до 10 тонн, ширина пролёта 9 метров, электрический привод, без тормоза. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-10T9M</vendorCode><param name="Грузоподъёмность">10 т</param><param name="Ширина пролёта">9 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="48" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-10t-9m-tormoz</url><price>450000</price><currencyId>RUB</currencyId><categoryId>2</categoryId><name>Концевая балка к подвесному крану, 10т, 9м, с тормозом</name><description>Концевая балка для подвесных кранов: грузоподъёмность до 10 тонн, ширина пролёта 9 метров, электрический привод, с тормозом. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-10T9MТ</vendorCode><param name="Грузоподъёмность">10 т</param><param name="Ширина пролёта">9 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="49" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-10t-15m</url><price>390000</price><currencyId>RUB</currencyId><categoryId>2</categoryId><name>Концевая балка к подвесному крану, 10т, 15м, без тормоза</name><description>Концевая балка для подвесных кранов: грузоподъёмность до 10 тонн, ширина пролёта 15 метров, электрический привод, без тормоза. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-10T15M</vendorCode><param name="Грузоподъёмность">10 т</param><param name="Ширина пролёта">15 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+            <offer id="50" available="true">
+                <url>https://ktmcranes.ru/produce/balki-podvesnye/podvesnye-10t-15m-tormoz</url><price>450000</price><currencyId>RUB</currencyId><categoryId>2</categoryId><name>Концевая балка к подвесному крану, 10т, 15м, с тормозом</name><description>Концевая балка для подвесных кранов: грузоподъёмность до 10 тонн, ширина пролёта 15 метров, электрический привод, с тормозом. Сертифицированная продукция. Гарантия и обслуживание.</description><picture>https://ktmcranes.ru/image/engineering/trolleys-suspension.jpg</picture><vendorCode>KБП-10T15MТ</vendorCode><param name="Грузоподъёмность">10 т</param><param name="Ширина пролёта">15 м</param><param name="Тип привода">Электрический</param>
+            </offer>
+        </offers>
+    </shop>
+</yml_catalog>

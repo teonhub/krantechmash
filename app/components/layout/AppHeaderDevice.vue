@@ -33,9 +33,9 @@
                         <li><NuxtLink @click="closeMenu" to="/produce/gantry">Козловой кран</NuxtLink></li>
                         <li><NuxtLink @click="closeMenu" to="/produce/mobile-transshipment">Перегрузочное устройство</NuxtLink></li>
                         <li><NuxtLink @click="closeMenu" to="/produce/trolleys-support">Концевые балки к опорному крану</NuxtLink></li>
-                        <li><NuxtLink @click="closeMenu" to="/produce/trolleys-suspension">Концевые балки к подвесному крану</NuxtLink></li>
+                        <li><NuxtLink @click="closeMenu" to="/produce/balki-podvesnye">Концевые балки к подвесному крану</NuxtLink></li>
                         <li><NuxtLink @click="closeMenu" to="/proekts">Проекты</NuxtLink></li>
-                        <li><NuxtLink @click="closeMenu" to="/vacancy">Вакансии</NuxtLink></li>
+                        <li><NuxtLink @click="closeMenu" to="/baza-znaniy">База знаний</NuxtLink></li>
                         <li><NuxtLink @click="closeMenu" to="/contact">Контакты</NuxtLink></li>
                     </ul>
                 </nav>

@@ -88,7 +88,7 @@
             price: '50 т'
         },
         {
-            url: '/produce/trolleys-suspension',
+            url: '/produce/balki-podvesnye',
             jpeg: '/image/engineering/trolleys-suspension.jpg',
             avif: '/image/engineering/trolleys-suspension.avif',
             name: 'Концевые балки к подвесному крану',
