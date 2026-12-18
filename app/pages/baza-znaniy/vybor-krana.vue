@@ -1,23 +1,11 @@
 <script setup lang="ts">
 
-    const route = useRoute()
-    const baseUrl = 'https://ktmcranes.ru'
-
-    useHead({
-        link: [{ rel: 'canonical', href: `${baseUrl}${route.path}` }],
+    useSeo({
         title: 'Какой грузоподъемный кран выбрать для цеха',
-        meta:
-            [
-                { name: 'description', content: 'Сравниваем опорные, подвесные и консольные краны, разбираем требования к грузоподъёмности и условиям эксплуатации. Учитываем важные факторы при подборе.'},
-                { property: 'og:title', content: 'ПК «Крантехмаш»' },
-                { property: 'og:description', content: 'Сравниваем опорные, подвесные и консольные краны, разбираем требования к грузоподъёмности и условиям эксплуатации. Учитываем важные факторы при подборе.' },
-                { property: 'og:image', content: 'https://ktmcranes.ru/files/image/baza-znaniy/vybor-krana.jpg' },
-                { property: 'og:url', content: 'https://ktmcranes.ru'+`${route.path}` },
-                { property: 'og:type', content: 'website' },
-                { property: 'og:site_name', content: 'ПК «Крантехмаш»' },
-                { property: 'og:locale', content: 'ru_RU' }
-            ]
-        })
+        description: 'Сравниваем опорные, подвесные и консольные краны, разбираем требования к грузоподъёмности и условиям эксплуатации. Учитываем важные факторы при подборе.',
+        keywords: 'сравнение опорных и подвесных, подбор кран-балки',
+        ogImage: 'https://ktmcranes.ru/files/image/baza-znaniy/vybor-krana-wide.jpg'
+    })
 
 </script>
 
@@ -29,7 +17,7 @@
         <div class="base-wrap">
             <CommonBaseStaticImage
                 src="/files/image/baza-znaniy/vybor-krana-wide.jpg"
-                alt="Какой грузоподъемный кран выбрать для цеха"
+                alt="Мостовой кран в цеху"
             />
             <div class="base-content">
                 <p>Подбор крана для цеха начинают с обследования здания. Инженеру необходимо уточнить массу самых тяжёлых грузов, ширину пролёта, высоту поднятия груза и определить режим работы крана, сколько часов в смену будет работать грузоподъемный кран. По этим данным подбирают тип крана, сечение пролетной балки и тип тельфера. Если ошибиться на старте, кран либо не справится с нагрузкой, либо окажется избыточно мощным и тяжёлым.</p>

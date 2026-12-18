@@ -1,24 +1,11 @@
 <script setup lang="ts">
 
-    const route = useRoute()
-    const baseUrl = 'https://ktmcranes.ru'
-
-    useHead({
-        link: [{ rel: 'canonical', href: `${baseUrl}${route.path}` }],
-        title: 'Проект : завод им.Медведева - кран опорный однобалочный',
-        meta:
-            [
-                { name: 'description', content: 'Реализованный проект опорного однобалочного крана грузоподъёмностью до 5 тонн, для предприятия «Завод им. Медведева» в городе Орле' },
-                { name: 'keywords', content: 'проекты крантехмаш, кран опорный однобалочный, кран однобалочный' },
-                { property: 'og:title', content: 'Реализованный проект для завода им.Медведева' },
-                { property: 'og:description', content: 'Реализованный проект опорного однобалочного крана грузоподъёмностью до 5 тонн, для предприятия «Завод им. Медведева» в городе Орле' },
-                { property: 'og:image', content: 'https://ktmcranes.ru/image/short/shorts-001.jpg' },
-                { property: 'og:url', content: 'https://ktmcranes.ru'+`${route.path}` },
-                { property: 'og:type', content: 'website' },
-                { property: 'og:site_name', content: 'ПК Крантехмаш' },
-                { property: 'og:locale', content: 'ru_RU' }
-            ]
-        })
+    useSeo({
+        title: 'Кран опорный однобалочный — завод им. Медведева | КТМ',
+        description: 'Реализованный проект опорного однобалочного крана грузоподъёмностью до 5 тонн для предприятия «Завод им. Медведева» в городе Орле',
+        keywords: 'проекты крантехмаш, кран опорный однобалочный, завода медведева',
+        ogImage: 'https://ktmcranes.ru/files/proekt/orel-medvd/02.avif'
+    })
 
 </script>
 <template>

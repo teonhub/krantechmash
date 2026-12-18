@@ -1,23 +1,11 @@
 <script setup lang="ts">
 
-    const route = useRoute()
-    const baseUrl = 'https://ktmcranes.ru'
-
-    useHead({
-        link: [{ rel: 'canonical', href: `${baseUrl}${route.path}` }],
-        title: 'Сравнение выгоды: двухбалочный и однобалочный опорный кран',
-        meta:
-            [
-                { name: 'description', content: 'Как рассчитать балочный опорный кран перед производством. Разбираем выбор грузоподъёмности, пролёта, высоты подъёма и режима работы оборудования.'},
-                { property: 'og:title', content: 'ПК «Крантехмаш»' },
-                { property: 'og:description', content: 'Как рассчитать балочный опорный кран перед производством. Разбираем выбор грузоподъёмности, пролёта, высоты подъёма и режима работы оборудования.' },
-                { property: 'og:image', content: 'https://ktmcranes.ru/files/image/baza-znaniy/kogda-vybrat-dvuhbalochnyj-kran.jpg' },
-                { property: 'og:url', content: 'https://ktmcranes.ru'+`${route.path}` },
-                { property: 'og:type', content: 'website' },
-                { property: 'og:site_name', content: 'ПК «Крантехмаш»' },
-                { property: 'og:locale', content: 'ru_RU' }
-            ]
-        })
+    useSeo({
+        title: 'Сравнение выгоды: двух и однобалочный опорный кран',
+        description: 'Как рассчитать балочный опорный кран перед производством. Разбираем выбор грузоподъёмности, пролёта, высоты подъёма и режима работы оборудования.',
+        keywords: 'рассчитать опорный кран, рассчитать мостовой кран',
+        ogImage: 'https://ktmcranes.ru/files/image/baza-znaniy/kogda-vybrat-dvuhbalochnyj-kran-wide.jpg'
+    })
 
 </script>
 

@@ -1,24 +1,11 @@
 <script setup lang="ts">
 
-    const route = useRoute()
-    const baseUrl = 'https://ktmcranes.ru'
-
-    useHead({
-        link: [{ rel: 'canonical', href: `${baseUrl}${route.path}` }],
-        title: 'Файлов-Cookie | ПК Крантехмаш',
-        meta:
-            [
-                { name: 'description', content: '' },
-                { name: 'keywords', content: '' },
-                { property: 'og:title', content: 'Файлов-Cookie | ПК Крантехмаш' },
-                { property: 'og:description', content: '' },
-                { property: 'og:image', content: 'https://ktmcranes.ru/image/short/shorts-001.jpg' },
-                { property: 'og:url', content: 'https://ktmcranes.ru'+`${route.path}` },
-                { property: 'og:type', content: 'website' },
-                { property: 'og:site_name', content: 'ПК Крантехмаш' },
-                { property: 'og:locale', content: 'ru_RU' }
-            ]
-        })
+    useSeo({
+        title: 'Файлы-Cookie',
+        description: 'Правила использования файлов-Cookie на сайте ПК Крантехмаш',
+        keywords: 'файлы-cookie',
+        ogImage: 'https://ktmcranes.ru/files/image/opengraph/main.jpg'
+    })
 
 </script>
 

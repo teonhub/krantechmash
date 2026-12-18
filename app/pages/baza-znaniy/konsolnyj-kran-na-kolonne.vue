@@ -1,23 +1,11 @@
 <script setup lang="ts">
 
-    const route = useRoute()
-    const baseUrl = 'https://ktmcranes.ru'
-
-    useHead({
-        link: [{ rel: 'canonical', href: `${baseUrl}${route.path}` }],
+    useSeo({
         title: 'Консольный кран на колонне',
-        meta:
-            [
-                { name: 'description', content: 'Консольный кран на колонне с ручным или электрическим поворотом: сравнение характеристик, преимуществ и особенностей выбора под задачи производства.'},
-                { property: 'og:title', content: 'ПК «Крантехмаш»' },
-                { property: 'og:description', content: 'Консольный кран на колонне с ручным или электрическим поворотом: сравнение характеристик, преимуществ и особенностей выбора под задачи производства.' },
-                { property: 'og:image', content: 'https://ktmcranes.ru/files/image/baza-znaniy/konsolnyj-kran-na-kolonne.jpg' },
-                { property: 'og:url', content: 'https://ktmcranes.ru'+`${route.path}` },
-                { property: 'og:type', content: 'website' },
-                { property: 'og:site_name', content: 'ПК «Крантехмаш»' },
-                { property: 'og:locale', content: 'ru_RU' }
-            ]
-        })
+        description: 'Консольный кран на колонне с ручным или электрическим поворотом: сравнение характеристик, преимуществ и особенностей выбора под задачи производства.',
+        keywords: 'кран на колонне, кран с ручным поворотом, кран с электрическим поворотом',
+        ogImage: 'https://ktmcranes.ru/files/image/baza-znaniy/konsolnyj-kran-na-kolonne-wide.jpg'
+    })
 
 </script>
 

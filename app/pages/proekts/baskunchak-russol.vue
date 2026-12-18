@@ -1,24 +1,11 @@
 <script setup lang="ts">
 
-    const route = useRoute()
-    const baseUrl = 'https://ktmcranes.ru'
-
-    useHead({
-        link: [{ rel: 'canonical', href: `${baseUrl}${route.path}` }],
-        title: 'Проект : Руссоль - кран опорный однобалочный',
-        meta:
-            [
-                { name: 'description', content: 'Реализованный проект крана опорного однобалочного грузоподъёмностью до 15 тонн, для предприятия «Руссоль» в поселке Нижний Баскунчак' },
-                { name: 'keywords', content: 'проекты крантехмаш, кран опорный однобалочный, кран опорный' },
-                { property: 'og:title', content: 'Реализованный проект для Руссоль' },
-                { property: 'og:description', content: 'Реализованный проект крана опорного однобалочного грузоподъёмностью до 15 тонн, для предприятия «Руссоль» в поселке Нижний Баскунчак' },
-                { property: 'og:image', content: 'https://ktmcranes.ru/image/short/shorts-001.jpg' },
-                { property: 'og:url', content: 'https://ktmcranes.ru'+`${route.path}` },
-                { property: 'og:type', content: 'website' },
-                { property: 'og:site_name', content: 'ПК Крантехмаш' },
-                { property: 'og:locale', content: 'ru_RU' }
-            ]
-        })
+    useSeo({
+        title: 'Кран опорный однобалочный — проект для Руссоль | КТМ',
+        description: 'Реализованный проект крана опорного однобалочного грузоподъемностью до 15 тонн на предприятии «Руссоль» в поселке Нижний Баскунчак',
+        keywords: 'проекты крантехмаш, кран опорный однобалочный, руссоль',
+        ogImage: 'https://ktmcranes.ru/files/proekt/baskunchak-russol/02.avif'
+    })
 
 </script>
 <template>

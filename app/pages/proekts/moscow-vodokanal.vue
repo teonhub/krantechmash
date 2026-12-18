@@ -1,24 +1,11 @@
 <script setup lang="ts">
 
-    const route = useRoute()
-    const baseUrl = 'https://ktmcranes.ru'
-
-    useHead({
-        link: [{ rel: 'canonical', href: `${baseUrl}${route.path}` }],
-        title: 'Проект : Мосводоканал - кран консольный ручной',
-        meta:
-            [
-                { name: 'description', content: 'Реализованный проект консольного ручного крана грузоподъёмностью до 0,5 тонн, для предприятия «Мосводоканал» в городе Москва' },
-                { name: 'keywords', content: 'проекты крантехмаш, консольный ручной кран, консольный кран' },
-                { property: 'og:title', content: 'Реализованный проект для Мосводоканал' },
-                { property: 'og:description', content: 'Реализованный проект консольного ручного крана грузоподъёмностью до 0,5 тонн, для предприятия «Мосводоканал» в городе Москва' },
-                { property: 'og:image', content: 'https://ktmcranes.ru/image/short/shorts-001.jpg' },
-                { property: 'og:url', content: 'https://ktmcranes.ru'+`${route.path}` },
-                { property: 'og:type', content: 'website' },
-                { property: 'og:site_name', content: 'ПК Крантехмаш' },
-                { property: 'og:locale', content: 'ru_RU' }
-            ]
-        })
+    useSeo({
+        title: 'Кран консольный ручной — проект для Мосводоканал | КТМ',
+        description: 'Реализованный проект консольного ручного крана грузоподъёмностью до 0,5 тонн для предприятия «Мосводоканал» в городе Москва',
+        keywords: 'проекты крантехмаш, консольный ручной кран, мосводоканал',
+        ogImage: 'https://ktmcranes.ru/files/proekt/orel-medvd/02.avif'
+    })
 
 </script>
 <template>

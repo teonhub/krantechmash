@@ -3,25 +3,12 @@
     import { ref } from 'vue'
     const isButtonDisabled = ref(true)
 
-    const route = useRoute()
-    const baseUrl = 'https://ktmcranes.ru'
-
-    useHead({
-        link: [{ rel: 'canonical', href: `${baseUrl}${route.path}` }],
-        title: 'ПК Крантехмаш: вакансии на производстве',
-        meta:
-            [
-                { name: 'description', content: 'Открыты вакансии в ПК Крантехмаш. Мы предлагаем стабильную работу, конкурентную зарплату и возможности для профессионального роста. Узнайте о текущих вакансиях и условиях трудоустройства на нашем сайте' },
-                { name: 'keywords', content: 'вакансии, вакансии крантехмаш' },
-                { property: 'og:title', content: 'Вакансии на производстве' },
-                { property: 'og:description', content: 'Открыты вакансии в ПК Крантехмаш. Мы предлагаем стабильную работу, конкурентную зарплату и возможности для профессионального роста. Узнайте о текущих вакансиях и условиях трудоустройства на нашем сайте' },
-                { property: 'og:image', content: 'https://ktmcranes.ru/image/short/shorts-001.jpg' },
-                { property: 'og:url', content: 'https://ktmcranes.ru'+`${route.path}` },
-                { property: 'og:type', content: 'website' },
-                { property: 'og:site_name', content: 'ПК Крантехмаш' },
-                { property: 'og:locale', content: 'ru_RU' }
-            ]
-        })
+    useSeo({
+        title: 'Вакансии на производстве ПК Крантехмаш',
+        description: 'Открыты вакансии в ПК Крантехмаш. Мы предлагаем стабильную работу, конкурентную зарплату и возможности для профессионального роста. Узнайте о текущих вакансиях и условиях трудоустройства на нашем сайте',
+        keywords: 'вакансии орёл, вакансии крантехмаш',
+        ogImage: 'https://ktmcranes.ru/files/image/opengraph/vacancy.jpg'
+    })
 
 </script>
 <template>

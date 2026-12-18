@@ -1,23 +1,11 @@
 <script setup lang="ts">
 
-    const route = useRoute()
-    const baseUrl = 'https://ktmcranes.ru'
-
-    useHead({
-        link: [{ rel: 'canonical', href: `${baseUrl}${route.path}` }],
+    useSeo({
         title: 'Однобалочный или двухбалочный опорный кран',
-        meta:
-            [
-                { name: 'description', content: 'Однобалочный или двухбалочный опорный кран: сравниваем грузоподъёмность, пролёт, высоту подъёма, стоимость изготовления и особенности монтажа.'},
-                { property: 'og:title', content: 'ПК «Крантехмаш»' },
-                { property: 'og:description', content: 'Однобалочный или двухбалочный опорный кран: сравниваем грузоподъёмность, пролёт, высоту подъёма, стоимость изготовления и особенности монтажа.' },
-                { property: 'og:image', content: 'https://ktmcranes.ru/files/image/baza-znaniy/odnobalochnyj-ili-dvuhbalochnyj-kran.jpg' },
-                { property: 'og:url', content: 'https://ktmcranes.ru'+`${route.path}` },
-                { property: 'og:type', content: 'website' },
-                { property: 'og:site_name', content: 'ПК «Крантехмаш»' },
-                { property: 'og:locale', content: 'ru_RU' }
-            ]
-        })
+        description: 'Однобалочный или двухбалочный опорный кран: сравниваем грузоподъёмность, пролёт, высоту подъёма, стоимость изготовления и особенности монтажа.',
+        keywords: 'мостовой кран, однобалочный опорный кран, двухбалочный опорный кран',
+        ogImage: 'https://ktmcranes.ru/files/image/baza-znaniy/odnobalochnyj-ili-dvuhbalochnyj-kran-wide.jpg'
+    })
 
 </script>
 

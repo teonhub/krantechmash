@@ -1,24 +1,11 @@
 <script setup lang="ts">
 
-    const route = useRoute()
-    const baseUrl = 'https://ktmcranes.ru'
-
-    useHead({
-        link: [{ rel: 'canonical', href: `${baseUrl}${route.path}` }],
-        title: 'Пользовательское соглашение | ПК Крантехмаш',
-        meta:
-            [
-                { name: 'description', content: 'Политика конфиденциальности и пользовательское соглашение' },
-                { name: 'keywords', content: '' },
-                { property: 'og:title', content: 'Пользовательское соглашение | ПК Крантехмаш' },
-                { property: 'og:description', content: 'Политика конфиденциальности и пользовательское соглашение' },
-                { property: 'og:image', content: 'https://ktmcranes.ru/image/short/shorts-001.jpg' },
-                { property: 'og:url', content: 'https://ktmcranes.ru'+`${route.path}` },
-                { property: 'og:type', content: 'website' },
-                { property: 'og:site_name', content: 'ПК Крантехмаш' },
-                { property: 'og:locale', content: 'ru_RU' }
-            ]
-        })
+    useSeo({
+        title: 'Пользовательское соглашение',
+        description: 'Политика конфиденциальности и пользовательское соглашение на сайте ПК Крантехмаш',
+        keywords: 'пользовательское соглашение ктм',
+        ogImage: 'https://ktmcranes.ru/files/image/opengraph/main.jpg'
+    })
 
 </script>
 

@@ -2,7 +2,7 @@
     <div class="salutation">
         <div class="inner-left">
             <div class="heading">
-                <div class="paragrah-large">Завод-изготовитель грузоподъемного оборудования</div>
+                <div class="paragrah-large">Производство грузоподъемного оборудования для предприятий</div>
                 <div class="paragrah-small">Полный цикл от проектирования до ввода в эксплуатацию. Гарантия на оборудование до&nbsp;2&nbsp;лет.</div>
             </div>
             <div class="layout-proekt">

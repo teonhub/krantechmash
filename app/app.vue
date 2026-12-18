@@ -4,6 +4,6 @@
     <NuxtPage />
     <LayoutAppFooter />
     <LayoutAppRequest />
-    <LayoutAppCall />
+    <LayoutAppMobilecall />
     </div>
 </template>

@@ -23,12 +23,7 @@
     RewriteRule ^(.*)$ https://%1/$1 [R=301,L]
 
     # ----------------------------------------------------------------------
-    # 4. 301-редиректы отдельных страниц
-    # ----------------------------------------------------------------------
-    RewriteRule ^produce/trolleys-suspension/?$ /produce/balki-podvesnye [R=301,L]
-
-    # ----------------------------------------------------------------------
-    # 5. Убираем "index.html" из URL
+    # 4. Убираем "index.html" из URL
     # ----------------------------------------------------------------------
     # Если пользователь явно набрал .../index.html
     RewriteCond %{THE_REQUEST} ^GET\ /.*/index\.html [NC]
@@ -36,18 +31,25 @@
     RewriteRule ^(.*)index\.html$ /$1 [R=301,L]
 
     # ----------------------------------------------------------------------
-    # 6. Убираем слеш в конце (Trailing Slash)
+    # 5. Убираем слеш в конце (Trailing Slash)
     # ----------------------------------------------------------------------
     # Если адрес заканчивается на слеш (и это не корень сайта)
-    RewriteCond %{REQUEST_URI} ^(.+)/$
-    RewriteRule ^(.+)/$ /$1 [R=301,L]
+    RewriteCond %{HTTPS} on [OR]
+    RewriteCond %{HTTP:X-Forwarded-Proto} https [NC]
+    RewriteRule ^(.+)/$ https://%{HTTP_HOST}/$1 [R=301,L]
+
+    RewriteCond %{HTTPS} off
+    RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+    RewriteRule ^(.+)/$ http://%{HTTP_HOST}/$1 [R=301,L]
 
     # ----------------------------------------------------------------------
-    # 7. Внутренняя маршрутизация
+    # 6. Внутренняя маршрутизация
     # ----------------------------------------------------------------------
+    
     # Если это реальный файл
     RewriteCond %{REQUEST_FILENAME} -f
     RewriteRule ^ - [L]
+
     # Подсовываем серверу index.html из папки
     RewriteCond %{REQUEST_FILENAME} -d
     RewriteRule ^(.*)$ $1/index.html [L]

@@ -1,24 +1,11 @@
 <script setup lang="ts">
 
-    const route = useRoute()
-    const baseUrl = 'https://ktmcranes.ru'
-
-    useHead({
-        link: [{ rel: 'canonical', href: `${baseUrl}${route.path}` }],
+    useSeo({
         title: 'Контакты | ПК Крантехмаш',
-        meta:
-            [
-                { name: 'description', content: 'Контактная информация ПК Крантехмаш. Телефон, адрес, схема проезда на предприятие.' },
-                { name: 'keywords', content: 'контакты крантехмаш' },
-                { property: 'og:title', content: 'Контакты | ПК Крантехмаш' },
-                { property: 'og:description', content: 'Контактная информация ПК Крантехмаш. Телефон, адрес, схема проезда на предприятие.' },
-                { property: 'og:image', content: 'https://ktmcranes.ru/image/short/shorts-001.jpg' },
-                { property: 'og:url', content: 'https://ktmcranes.ru'+`${route.path}` },
-                { property: 'og:type', content: 'website' },
-                { property: 'og:site_name', content: 'ПК Крантехмаш' },
-                { property: 'og:locale', content: 'ru_RU' }
-            ]
-        })
+        description: 'Контактная информация ПК Крантехмаш. Телефон, адрес, график работы, схема проезда на предприятие.',
+        keywords: 'контакты крантехмаш, телефон крантехмаш, контакты ктм',
+        ogImage: 'https://ktmcranes.ru/files/image/opengraph/main.jpg'
+    })
 
 </script>
 
@@ -33,7 +20,7 @@
                     </div>
                     <div class="contact-cell">
                         <div class="contact-header">Телефон</div>
-                        <div class="contact-content"><a href="tel:+79313787378">+7 931 378 73 78</a></div>
+                        <div class="contact-content"><a href="tel:+79313787378" target="_blank" rel="noopener noreferrer">+7 931 378 73 78</a></div>
                     </div>
                     <div class="contact-cell">
                         <div class="contact-header">Почта</div>
@@ -45,7 +32,7 @@
                     </div>
                     <div class="contact-cell">
                         <div class="contact-header">Мессенджер</div>
-                        <div class="contact-content"><a href="https://t.me/krantehmash" target="_blank">Telegram | @krantehmash</a></div>
+                        <div class="contact-content"><a href="https://t.me/krantehmash" target="_blank" rel="noopener noreferrer">Telegram | @krantehmash</a></div>
                     </div>
                     <div class="contact-cell">
                         <div class="contact-header">ОГРН / ИНН</div>

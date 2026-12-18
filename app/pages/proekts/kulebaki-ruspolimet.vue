@@ -1,24 +1,11 @@
 <script setup lang="ts">
 
-    const route = useRoute()
-    const baseUrl = 'https://ktmcranes.ru'
-
-    useHead({
-        link: [{ rel: 'canonical', href: `${baseUrl}${route.path}` }],
-        title: 'Проект : Русполимет - кран козловой',
-        meta:
-            [
-                { name: 'description', content: 'Реализованный проект крана козлового грузоподъёмностью до 16 тонн, для предприятия «Русполимет» в городе Кулебаки. Изготовление изделия и монтаж составил 45 рабочих дней' },
-                { name: 'keywords', content: 'проекты крантехмаш, кран козловой' },
-                { property: 'og:title', content: 'Реализованный проект для Русполимет' },
-                { property: 'og:description', content: 'Реализованный проект крана козлового грузоподъёмностью до 16 тонн, для предприятия «Русполимет» в городе Кулебаки. Изготовление изделия и монтаж составил 45 рабочих дней' },
-                { property: 'og:image', content: 'https://ktmcranes.ru/image/short/shorts-001.jpg' },
-                { property: 'og:url', content: 'https://ktmcranes.ru'+`${route.path}` },
-                { property: 'og:type', content: 'website' },
-                { property: 'og:site_name', content: 'ПК Крантехмаш' },
-                { property: 'og:locale', content: 'ru_RU' }
-            ]
-        })
+    useSeo({
+        title: 'Кран козловой — проект для Русполимет | КТМ',
+        description: 'Реализованный проект крана козлового грузоподъёмностью до 16 тонн для предприятия «Русполимет» в городе Кулебаки. Изготовление изделия и монтаж составил 45 рабочих дней',
+        keywords: 'проекты крантехмаш, кран козловой, русполимет',
+        ogImage: 'https://ktmcranes.ru/files/proekt/kulebaki-ruspolimet/03.avif'
+    })
 
 </script>
 <template>

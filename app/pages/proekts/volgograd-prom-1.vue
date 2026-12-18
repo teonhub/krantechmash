@@ -1,24 +1,11 @@
 <script setup lang="ts">
 
-    const route = useRoute()
-    const baseUrl = 'https://ktmcranes.ru'
-
-    useHead({
-        link: [{ rel: 'canonical', href: `${baseUrl}${route.path}` }],
-        title: 'Проект : промышленное предприятие г. Волгоград - кран опорный двухбалочный',
-        meta:
-            [
-                { name: 'description', content: 'Реализованный проект крана высоконагрузочного опорного двухбалочного грузоподъёмностью до 20 тонн, для промышленного предприятия в городе Волгоград' },
-                { name: 'keywords', content: 'проекты крантехмаш, кран опорный двухбалочный, кран двухбалочный, кран опорный' },
-                { property: 'og:title', content: 'Реализованный проект крана опорного двухбалочного' },
-                { property: 'og:description', content: 'Реализованный проект крана высоконагрузочного опорного двухбалочного грузоподъёмностью до 20 тонн, для промышленного предприятия в городе Волгоград' },
-                { property: 'og:image', content: 'https://ktmcranes.ru/image/short/shorts-001.jpg' },
-                { property: 'og:url', content: 'https://ktmcranes.ru'+`${route.path}` },
-                { property: 'og:type', content: 'website' },
-                { property: 'og:site_name', content: 'ПК Крантехмаш' },
-                { property: 'og:locale', content: 'ru_RU' }
-            ]
-        })
+    useSeo({
+        title: 'Кран опорный двухбалочный — проект в Волгограде | КТМ',
+        description: 'Реализованный проект опорного двухбалочного крана грузоподъёмностью до 20 тонн для промышленного предприятия в Волгограде',
+        keywords: 'проекты крантехмаш, кран опорный двухбалочный, кран двухбалочный',
+        ogImage: 'https://ktmcranes.ru/files/proekt/volgograd-prom-1/07.avif'
+    })
 
 </script>
 <template>

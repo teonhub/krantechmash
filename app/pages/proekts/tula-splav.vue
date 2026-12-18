@@ -1,24 +1,11 @@
 <script setup lang="ts">
 
-    const route = useRoute()
-    const baseUrl = 'https://ktmcranes.ru'
-
-    useHead({
-        link: [{ rel: 'canonical', href: `${baseUrl}${route.path}` }],
-        title: 'Проект : НПО Сплав имени А.Н. Ганичева - кран консольный электрический',
-        meta:
-            [
-                { name: 'description', content: 'Реализованный проект консольного ручного крана грузоподъёмностью до 0,5 тонн, для предприятия «НПО Сплав имени А.Н. Ганичева» в городе Тула' },
-                { name: 'keywords', content: 'проекты крантехмаш, консольный ручной кран, консольный кран' },
-                { property: 'og:title', content: 'Реализованный проект для НПО Сплав имени А.Н. Ганичева' },
-                { property: 'og:description', content: 'Реализованный проект консольного ручного крана грузоподъёмностью до 0,5 тонн, для предприятия «НПО Сплав имени А.Н. Ганичева» в городе Тула' },
-                { property: 'og:image', content: 'https://ktmcranes.ru/image/short/shorts-001.jpg' },
-                { property: 'og:url', content: 'https://ktmcranes.ru'+`${route.path}` },
-                { property: 'og:type', content: 'website' },
-                { property: 'og:site_name', content: 'ПК Крантехмаш' },
-                { property: 'og:locale', content: 'ru_RU' }
-            ]
-        })
+    useSeo({
+        title: 'Кран консольный ручной — проект для «НПО Сплав» | КТМ',
+        description: 'Реализованный проект консольного ручного крана грузоподъёмностью до 0,5 тонн для предприятия «НПО Сплав имени А.Н. Ганичева» в городе Тула',
+        keywords: 'нпо сплав, проекты крантехмаш, консольный ручной кран',
+        ogImage: 'https://ktmcranes.ru/files/proekt/tula-splav/02.avif'
+    })
 
 </script>
 <template>

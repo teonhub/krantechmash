@@ -1,23 +1,11 @@
 <script setup lang="ts">
 
-    const route = useRoute()
-    const baseUrl = 'https://ktmcranes.ru'
-
-    useHead({
-        link: [{ rel: 'canonical', href: `${baseUrl}${route.path}` }],
+    useSeo({
         title: 'Как рассчитать параметры консольного крана',
-        meta:
-            [
-                { name: 'description', content: 'Разбираем выбор грузоподъёмности, вылета стрелы, высоты подъёма, угла поворота и фундамента. Подбор тали и мотор-редукторов'},
-                { property: 'og:title', content: 'ПК «Крантехмаш»' },
-                { property: 'og:description', content: 'Разбираем выбор грузоподъёмности, вылета стрелы, высоты подъёма, угла поворота и фундамента. Подбор тали и мотор-редукторов' },
-                { property: 'og:image', content: 'https://ktmcranes.ru/files/image/baza-znaniy/raschet-konsolnogo-krana.jpg' },
-                { property: 'og:url', content: 'https://ktmcranes.ru'+`${route.path}` },
-                { property: 'og:type', content: 'website' },
-                { property: 'og:site_name', content: 'ПК «Крантехмаш»' },
-                { property: 'og:locale', content: 'ru_RU' }
-            ]
-        })
+        description: 'Разбираем выбор грузоподъёмности, вылета стрелы, высоты подъёма, угла поворота и фундамента. Подбор тали и мотор-редукторов.',
+        keywords: 'рассчитать консольный кран, параметры консольного крана, подбор тали',
+        ogImage: 'https://ktmcranes.ru/files/image/baza-znaniy/raschet-konsolnogo-krana-wide.jpg'
+    })
 
 </script>
 
@@ -29,7 +17,7 @@
         <div class="base-wrap">
             <CommonBaseStaticImage
                 src="/files/image/baza-znaniy/raschet-konsolnogo-krana-wide.jpg"
-                alt="Рассчет параметров консольного крана"
+                alt="Элемент чертежа консольного крана"
             />
             <div class="base-content">
                 <p>Консольный кран проектируют под конкретное рабочее место, поэтому расчёт начинают с замеров на участке. Нужно знать массу груза, расстояние от колонны до точки подъёма, высоту помещения и сектор, в котором будет поворачиваться стрела, а также вылет консоли. По этим данным определяют сечение колонны, длину консоли и размеры фундамента. Ошибка хотя бы в одном параметре заставит переделывать проект.</p>

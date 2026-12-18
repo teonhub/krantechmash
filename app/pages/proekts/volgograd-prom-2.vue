@@ -1,24 +1,11 @@
 <script setup lang="ts">
 
-    const route = useRoute()
-    const baseUrl = 'https://ktmcranes.ru'
-
-    useHead({
-        link: [{ rel: 'canonical', href: `${baseUrl}${route.path}` }],
-        title: 'Проект: промышленное предприятие г. Волгоград - кран опорный однобалочный',
-        meta:
-            [
-                { name: 'description', content: 'Реализованный второй проект крана опорного однобалочного грузоподъёмностью до 5 тонн, для промышленного предприятия в городе Волгоград' },
-                { name: 'keywords', content: 'проекты крантехмаш, кран опорный' },
-                { property: 'og:title', content: 'Реализованный проект крана опорного однобалочного' },
-                { property: 'og:description', content: 'Реализованный второй проект крана опорного однобалочного грузоподъёмностью до 5 тонн, для промышленного предприятия в городе Волгоград' },
-                { property: 'og:image', content: 'https://ktmcranes.ru/image/short/shorts-001.jpg' },
-                { property: 'og:url', content: 'https://ktmcranes.ru'+`${route.path}` },
-                { property: 'og:type', content: 'website' },
-                { property: 'og:site_name', content: 'ПК Крантехмаш' },
-                { property: 'og:locale', content: 'ru_RU' }
-            ]
-        })
+    useSeo({
+        title: 'Кран опорный однобалочный пролётом 15 м. — проект в Волгограде | КТМ',
+        description: 'Второй проект для предприятия в Волгограде: опорный однобалочный кран грузоподъёмностью до 5 тонн, ширина пролета 15 м. Повторное доверие заказчика',
+        keywords: 'проекты крантехмаш, кран опорный однобалочный',
+        ogImage: 'https://ktmcranes.ru/files/proekt/volgograd-prom-2/02.avif'
+    })
 
 </script>
 <template>

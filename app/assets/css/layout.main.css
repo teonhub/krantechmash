@@ -166,7 +166,7 @@ main .salutation .inner-left{
 
 main .salutation .inner-left .heading .paragrah-large{
     max-width: 350px;
-    margin-bottom: 30px;
+    margin-bottom: 20px;
     font-family: 'Condens';
     text-transform: uppercase;
     font-size: 72px;
@@ -335,7 +335,6 @@ main .salutation .inner-center h1{
     margin: 0;
     
     font-family: 'Condens';
-    font-weight: 100;
     font-size: 13vw;
     letter-spacing: -2px;
     text-transform: uppercase;
@@ -663,7 +662,6 @@ main .proekt-wrap h2{
     font-family: 'Condens';
     text-transform: uppercase;
     font-size: 92px;
-    font-weight: 100;
 }
 
 main .proekt-wrap .grid-4{
@@ -961,7 +959,6 @@ main .shorts-wrap h3{
     font-family: 'Condens';
     text-transform: uppercase;
     font-size: 92px;
-    font-weight: 100;
 }
 
 main .shorts-wrap .shorts-inner{
